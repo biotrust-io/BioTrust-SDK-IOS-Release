@@ -6736,13 +6736,20 @@
       },
       {
         "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
+        "name": "CoreVideo",
+        "printedName": "CoreVideo",
         "declKind": "Import",
         "moduleName": "BioTrust",
         "declAttributes": [
           "RawDocComment"
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "BioTrust"
       },
       {
         "kind": "TypeDecl",
@@ -7454,6 +7461,266 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "intercom",
+            "printedName": "intercom",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8BioTrust14BTAccessPolicyV8intercomSbSgvp",
+            "mangledName": "$s8BioTrust14BTAccessPolicyV8intercomSbSgvp",
+            "moduleName": "BioTrust",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.Bool?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8BioTrust14BTAccessPolicyV8intercomSbSgvg",
+                "mangledName": "$s8BioTrust14BTAccessPolicyV8intercomSbSgvg",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "intercomAllowed",
+            "printedName": "intercomAllowed",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8BioTrust14BTAccessPolicyV15intercomAllowedSbSgvp",
+            "mangledName": "$s8BioTrust14BTAccessPolicyV15intercomAllowedSbSgvp",
+            "moduleName": "BioTrust",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.Bool?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8BioTrust14BTAccessPolicyV15intercomAllowedSbSgvg",
+                "mangledName": "$s8BioTrust14BTAccessPolicyV15intercomAllowedSbSgvg",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "intercomDirectories",
+            "printedName": "intercomDirectories",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[BioTrust.BTIntercomDirectory]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[BioTrust.BTIntercomDirectory]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BTIntercomDirectory",
+                        "printedName": "BioTrust.BTIntercomDirectory",
+                        "usr": "s:8BioTrust19BTIntercomDirectoryV"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8BioTrust14BTAccessPolicyV19intercomDirectoriesSayAA19BTIntercomDirectoryVGSgvp",
+            "mangledName": "$s8BioTrust14BTAccessPolicyV19intercomDirectoriesSayAA19BTIntercomDirectoryVGSgvp",
+            "moduleName": "BioTrust",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "[BioTrust.BTIntercomDirectory]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[BioTrust.BTIntercomDirectory]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "BTIntercomDirectory",
+                            "printedName": "BioTrust.BTIntercomDirectory",
+                            "usr": "s:8BioTrust19BTIntercomDirectoryV"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8BioTrust14BTAccessPolicyV19intercomDirectoriesSayAA19BTIntercomDirectoryVGSgvg",
+                "mangledName": "$s8BioTrust14BTAccessPolicyV19intercomDirectoriesSayAA19BTIntercomDirectoryVGSgvg",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "intercomConcierge",
+            "printedName": "intercomConcierge",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8BioTrust14BTAccessPolicyV17intercomConciergeSbSgvp",
+            "mangledName": "$s8BioTrust14BTAccessPolicyV17intercomConciergeSbSgvp",
+            "moduleName": "BioTrust",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.Bool?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8BioTrust14BTAccessPolicyV17intercomConciergeSbSgvg",
+                "mangledName": "$s8BioTrust14BTAccessPolicyV17intercomConciergeSbSgvg",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init(from:)",
@@ -7541,6 +7808,269 @@
             "printedName": "Encodable",
             "usr": "s:SE",
             "mangledName": "$sSE"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BTIntercomDirectory",
+        "printedName": "BTIntercomDirectory",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "id",
+            "printedName": "id",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8BioTrust19BTIntercomDirectoryV2idSivp",
+            "mangledName": "$s8BioTrust19BTIntercomDirectoryV2idSivp",
+            "moduleName": "BioTrust",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8BioTrust19BTIntercomDirectoryV2idSivg",
+                "mangledName": "$s8BioTrust19BTIntercomDirectoryV2idSivg",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "name",
+            "printedName": "name",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8BioTrust19BTIntercomDirectoryV4nameSSvp",
+            "mangledName": "$s8BioTrust19BTIntercomDirectoryV4nameSSvp",
+            "moduleName": "BioTrust",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8BioTrust19BTIntercomDirectoryV4nameSSvg",
+                "mangledName": "$s8BioTrust19BTIntercomDirectoryV4nameSSvg",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(id:name:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BTIntercomDirectory",
+                "printedName": "BioTrust.BTIntercomDirectory",
+                "usr": "s:8BioTrust19BTIntercomDirectoryV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8BioTrust19BTIntercomDirectoryV2id4nameACSi_SStcfc",
+            "mangledName": "$s8BioTrust19BTIntercomDirectoryV2id4nameACSi_SStcfc",
+            "moduleName": "BioTrust",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BTIntercomDirectory",
+                "printedName": "BioTrust.BTIntercomDirectory",
+                "usr": "s:8BioTrust19BTIntercomDirectoryV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8BioTrust19BTIntercomDirectoryV4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s8BioTrust19BTIntercomDirectoryV4fromACs7Decoder_p_tKcfc",
+            "moduleName": "BioTrust",
+            "implicit": true,
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8BioTrust19BTIntercomDirectoryV6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s8BioTrust19BTIntercomDirectoryV6encode2toys7Encoder_p_tKF",
+            "moduleName": "BioTrust",
+            "implicit": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BTIntercomDirectory",
+                "printedName": "BioTrust.BTIntercomDirectory",
+                "usr": "s:8BioTrust19BTIntercomDirectoryV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BTIntercomDirectory",
+                "printedName": "BioTrust.BTIntercomDirectory",
+                "usr": "s:8BioTrust19BTIntercomDirectoryV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8BioTrust19BTIntercomDirectoryV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s8BioTrust19BTIntercomDirectoryV2eeoiySbAC_ACtFZ",
+            "moduleName": "BioTrust",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:8BioTrust19BTIntercomDirectoryV",
+        "mangledName": "$s8BioTrust19BTIntercomDirectoryV",
+        "moduleName": "BioTrust",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
           }
         ]
       },
@@ -9150,6 +9680,171 @@
       },
       {
         "kind": "TypeDecl",
+        "name": "BTIntercomSessionObserver",
+        "printedName": "BTIntercomSessionObserver",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "intercomSessionDidAuthorize",
+            "printedName": "intercomSessionDidAuthorize()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8BioTrust25BTIntercomSessionObserverP08intercomD12DidAuthorizeyyF",
+            "mangledName": "$s8BioTrust25BTIntercomSessionObserverP08intercomD12DidAuthorizeyyF",
+            "moduleName": "BioTrust",
+            "genericSig": "<τ_0_0 where τ_0_0 : BioTrust.BTIntercomSessionObserver>",
+            "sugared_genericSig": "<Self where Self : BioTrust.BTIntercomSessionObserver>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "intercomSessionDidFindUnknown",
+            "printedName": "intercomSessionDidFindUnknown()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8BioTrust25BTIntercomSessionObserverP08intercomD14DidFindUnknownyyF",
+            "mangledName": "$s8BioTrust25BTIntercomSessionObserverP08intercomD14DidFindUnknownyyF",
+            "moduleName": "BioTrust",
+            "genericSig": "<τ_0_0 where τ_0_0 : BioTrust.BTIntercomSessionObserver>",
+            "sugared_genericSig": "<Self where Self : BioTrust.BTIntercomSessionObserver>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "intercomSessionDidChangePresence",
+            "printedName": "intercomSessionDidChangePresence(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8BioTrust25BTIntercomSessionObserverP08intercomD17DidChangePresenceyySbF",
+            "mangledName": "$s8BioTrust25BTIntercomSessionObserverP08intercomD17DidChangePresenceyySbF",
+            "moduleName": "BioTrust",
+            "genericSig": "<τ_0_0 where τ_0_0 : BioTrust.BTIntercomSessionObserver>",
+            "sugared_genericSig": "<Self where Self : BioTrust.BTIntercomSessionObserver>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "intercomSessionDidFailLiveness",
+            "printedName": "intercomSessionDidFailLiveness()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8BioTrust25BTIntercomSessionObserverP08intercomD15DidFailLivenessyyF",
+            "mangledName": "$s8BioTrust25BTIntercomSessionObserverP08intercomD15DidFailLivenessyyF",
+            "moduleName": "BioTrust",
+            "genericSig": "<τ_0_0 where τ_0_0 : BioTrust.BTIntercomSessionObserver>",
+            "sugared_genericSig": "<Self where Self : BioTrust.BTIntercomSessionObserver>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "intercomSessionDidValidate",
+            "printedName": "intercomSessionDidValidate(transactionCode:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8BioTrust25BTIntercomSessionObserverP08intercomD11DidValidate15transactionCodeySi_tF",
+            "mangledName": "$s8BioTrust25BTIntercomSessionObserverP08intercomD11DidValidate15transactionCodeySi_tF",
+            "moduleName": "BioTrust",
+            "genericSig": "<τ_0_0 where τ_0_0 : BioTrust.BTIntercomSessionObserver>",
+            "sugared_genericSig": "<Self where Self : BioTrust.BTIntercomSessionObserver>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "s:8BioTrust25BTIntercomSessionObserverP",
+        "mangledName": "$s8BioTrust25BTIntercomSessionObserverP",
+        "moduleName": "BioTrust",
+        "genericSig": "<τ_0_0 : AnyObject>",
+        "sugared_genericSig": "<Self : AnyObject>",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
         "name": "BTAccessSession",
         "printedName": "BTAccessSession",
         "children": [
@@ -9372,6 +10067,504 @@
                 "accessorKind": "get"
               }
             ]
+          },
+          {
+            "kind": "Var",
+            "name": "intercomObserver",
+            "printedName": "intercomObserver",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "WeakStorage",
+                "printedName": "(any BioTrust.BTIntercomSessionObserver)?"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8BioTrust15BTAccessSessionC16intercomObserverAA010BTIntercomdF0_pSgvp",
+            "mangledName": "$s8BioTrust15BTAccessSessionC16intercomObserverAA010BTIntercomdF0_pSgvp",
+            "moduleName": "BioTrust",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "ReferenceOwnership",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "ownership": 1,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "(any BioTrust.BTIntercomSessionObserver)?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BTIntercomSessionObserver",
+                        "printedName": "any BioTrust.BTIntercomSessionObserver",
+                        "usr": "s:8BioTrust25BTIntercomSessionObserverP"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8BioTrust15BTAccessSessionC16intercomObserverAA010BTIntercomdF0_pSgvg",
+                "mangledName": "$s8BioTrust15BTAccessSessionC16intercomObserverAA010BTIntercomdF0_pSgvg",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "(any BioTrust.BTIntercomSessionObserver)?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BTIntercomSessionObserver",
+                        "printedName": "any BioTrust.BTIntercomSessionObserver",
+                        "usr": "s:8BioTrust25BTIntercomSessionObserverP"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8BioTrust15BTAccessSessionC16intercomObserverAA010BTIntercomdF0_pSgvs",
+                "mangledName": "$s8BioTrust15BTAccessSessionC16intercomObserverAA010BTIntercomdF0_pSgvs",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8BioTrust15BTAccessSessionC16intercomObserverAA010BTIntercomdF0_pSgvM",
+                "mangledName": "$s8BioTrust15BTAccessSessionC16intercomObserverAA010BTIntercomdF0_pSgvM",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isIntercomEnabledAtAccessPoint",
+            "printedName": "isIntercomEnabledAtAccessPoint",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@BioTrust@objc(cs)BTAccessSession(py)isIntercomEnabledAtAccessPoint",
+            "mangledName": "$s8BioTrust15BTAccessSessionC30isIntercomEnabledAtAccessPointSbvp",
+            "moduleName": "BioTrust",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@BioTrust@objc(cs)BTAccessSession(im)isIntercomEnabledAtAccessPoint",
+                "mangledName": "$s8BioTrust15BTAccessSessionC30isIntercomEnabledAtAccessPointSbvg",
+                "moduleName": "BioTrust",
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isIntercomAllowed",
+            "printedName": "isIntercomAllowed",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@BioTrust@objc(cs)BTAccessSession(py)isIntercomAllowed",
+            "mangledName": "$s8BioTrust15BTAccessSessionC17isIntercomAllowedSbvp",
+            "moduleName": "BioTrust",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@BioTrust@objc(cs)BTAccessSession(im)isIntercomAllowed",
+                "mangledName": "$s8BioTrust15BTAccessSessionC17isIntercomAllowedSbvg",
+                "moduleName": "BioTrust",
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isIntercomConciergeAvailable",
+            "printedName": "isIntercomConciergeAvailable",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@BioTrust@objc(cs)BTAccessSession(py)isIntercomConciergeAvailable",
+            "mangledName": "$s8BioTrust15BTAccessSessionC28isIntercomConciergeAvailableSbvp",
+            "moduleName": "BioTrust",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@BioTrust@objc(cs)BTAccessSession(im)isIntercomConciergeAvailable",
+                "mangledName": "$s8BioTrust15BTAccessSessionC28isIntercomConciergeAvailableSbvg",
+                "moduleName": "BioTrust",
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "intercomDirectories",
+            "printedName": "intercomDirectories",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[BioTrust.BTIntercomDirectory]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BTIntercomDirectory",
+                    "printedName": "BioTrust.BTIntercomDirectory",
+                    "usr": "s:8BioTrust19BTIntercomDirectoryV"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8BioTrust15BTAccessSessionC19intercomDirectoriesSayAA19BTIntercomDirectoryVGvp",
+            "mangledName": "$s8BioTrust15BTAccessSessionC19intercomDirectoriesSayAA19BTIntercomDirectoryVGvp",
+            "moduleName": "BioTrust",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[BioTrust.BTIntercomDirectory]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BTIntercomDirectory",
+                        "printedName": "BioTrust.BTIntercomDirectory",
+                        "usr": "s:8BioTrust19BTIntercomDirectoryV"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8BioTrust15BTAccessSessionC19intercomDirectoriesSayAA19BTIntercomDirectoryVGvg",
+                "mangledName": "$s8BioTrust15BTAccessSessionC19intercomDirectoriesSayAA19BTIntercomDirectoryVGvg",
+                "moduleName": "BioTrust",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "apiUrlInUse",
+            "printedName": "apiUrlInUse",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@BioTrust@objc(cs)BTAccessSession(py)apiUrlInUse",
+            "mangledName": "$s8BioTrust15BTAccessSessionC11apiUrlInUseSSvp",
+            "moduleName": "BioTrust",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@BioTrust@objc(cs)BTAccessSession(im)apiUrlInUse",
+                "mangledName": "$s8BioTrust15BTAccessSessionC11apiUrlInUseSSvg",
+                "moduleName": "BioTrust",
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "intercomTerminalToken",
+            "printedName": "intercomTerminalToken()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8BioTrust15BTAccessSessionC21intercomTerminalTokenSSSgyYaF",
+            "mangledName": "$s8BioTrust15BTAccessSessionC21intercomTerminalTokenSSSgyYaF",
+            "moduleName": "BioTrust",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setIntercomCall",
+            "printedName": "setIntercomCall(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8BioTrust15BTAccessSessionC15setIntercomCallyySSSgF",
+            "mangledName": "$s8BioTrust15BTAccessSessionC15setIntercomCallyySSSgF",
+            "moduleName": "BioTrust",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setIntercomFrameListener",
+            "printedName": "setIntercomFrameListener(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((CoreVideo.CVBuffer, Swift.Int, Swift.Int64) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(CoreVideo.CVBuffer, Swift.Int, Swift.Int64) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Tuple",
+                        "printedName": "(CoreVideo.CVBuffer, Swift.Int, Swift.Int64)",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "CVBuffer",
+                            "printedName": "CoreVideo.CVBuffer",
+                            "usr": "c:@T@CVBufferRef"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Int",
+                            "printedName": "Swift.Int",
+                            "usr": "s:Si"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Int64",
+                            "printedName": "Swift.Int64",
+                            "usr": "s:s5Int64V"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8BioTrust15BTAccessSessionC24setIntercomFrameListeneryyySo11CVBufferRefa_Sis5Int64VtcSgF",
+            "mangledName": "$s8BioTrust15BTAccessSessionC24setIntercomFrameListeneryyySo11CVBufferRefa_Sis5Int64VtcSgF",
+            "moduleName": "BioTrust",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setRecognitionPaused",
+            "printedName": "setRecognitionPaused(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8BioTrust15BTAccessSessionC20setRecognitionPausedyySbF",
+            "mangledName": "$s8BioTrust15BTAccessSessionC20setRecognitionPausedyySbF",
+            "moduleName": "BioTrust",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
           },
           {
             "kind": "Constructor",
@@ -10158,6 +11351,1792 @@
             "printedName": "ValidationCallback",
             "usr": "s:8BioTrust18ValidationCallbackP",
             "mangledName": "$s8BioTrust18ValidationCallbackP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "BioTrust",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BTIntercomMode",
+        "printedName": "BTIntercomMode",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "auto",
+            "printedName": "auto",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BioTrust.BTIntercomMode.Type) -> BioTrust.BTIntercomMode",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BTIntercomMode",
+                    "printedName": "BioTrust.BTIntercomMode",
+                    "usr": "c:@M@BioTrust@E@BTIntercomMode"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BioTrust.BTIntercomMode.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BTIntercomMode",
+                        "printedName": "BioTrust.BTIntercomMode",
+                        "usr": "c:@M@BioTrust@E@BTIntercomMode"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@BioTrust@E@BTIntercomMode@BTIntercomModeAuto",
+            "mangledName": "$s8BioTrust14BTIntercomModeO4autoyA2CmF",
+            "moduleName": "BioTrust",
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "fixedbinaryorder": 0
+          },
+          {
+            "kind": "Var",
+            "name": "enabled",
+            "printedName": "enabled",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BioTrust.BTIntercomMode.Type) -> BioTrust.BTIntercomMode",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BTIntercomMode",
+                    "printedName": "BioTrust.BTIntercomMode",
+                    "usr": "c:@M@BioTrust@E@BTIntercomMode"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BioTrust.BTIntercomMode.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BTIntercomMode",
+                        "printedName": "BioTrust.BTIntercomMode",
+                        "usr": "c:@M@BioTrust@E@BTIntercomMode"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@BioTrust@E@BTIntercomMode@BTIntercomModeEnabled",
+            "mangledName": "$s8BioTrust14BTIntercomModeO7enabledyA2CmF",
+            "moduleName": "BioTrust",
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "fixedbinaryorder": 1
+          },
+          {
+            "kind": "Var",
+            "name": "disabled",
+            "printedName": "disabled",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BioTrust.BTIntercomMode.Type) -> BioTrust.BTIntercomMode",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BTIntercomMode",
+                    "printedName": "BioTrust.BTIntercomMode",
+                    "usr": "c:@M@BioTrust@E@BTIntercomMode"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BioTrust.BTIntercomMode.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BTIntercomMode",
+                        "printedName": "BioTrust.BTIntercomMode",
+                        "usr": "c:@M@BioTrust@E@BTIntercomMode"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@BioTrust@E@BTIntercomMode@BTIntercomModeDisabled",
+            "mangledName": "$s8BioTrust14BTIntercomModeO8disabledyA2CmF",
+            "moduleName": "BioTrust",
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "fixedbinaryorder": 2
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "BioTrust.BTIntercomMode?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BTIntercomMode",
+                    "printedName": "BioTrust.BTIntercomMode",
+                    "usr": "c:@M@BioTrust@E@BTIntercomMode"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8BioTrust14BTIntercomModeO8rawValueACSgSi_tcfc",
+            "mangledName": "$s8BioTrust14BTIntercomModeO8rawValueACSgSi_tcfc",
+            "moduleName": "BioTrust",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8BioTrust14BTIntercomModeO8rawValueSivp",
+            "mangledName": "$s8BioTrust14BTIntercomModeO8rawValueSivp",
+            "moduleName": "BioTrust",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8BioTrust14BTIntercomModeO8rawValueSivg",
+                "mangledName": "$s8BioTrust14BTIntercomModeO8rawValueSivg",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "c:@M@BioTrust@E@BTIntercomMode",
+        "mangledName": "$s8BioTrust14BTIntercomModeO",
+        "moduleName": "BioTrust",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC",
+          "RawDocComment"
+        ],
+        "enumRawTypeName": "Int",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BTIntercomOverlayConfig",
+        "printedName": "BTIntercomOverlayConfig",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "mode",
+            "printedName": "mode",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BTIntercomMode",
+                "printedName": "BioTrust.BTIntercomMode",
+                "usr": "c:@M@BioTrust@E@BTIntercomMode"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlayConfig(py)mode",
+            "mangledName": "$s8BioTrust23BTIntercomOverlayConfigC4modeAA0C4ModeOvp",
+            "moduleName": "BioTrust",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BTIntercomMode",
+                    "printedName": "BioTrust.BTIntercomMode",
+                    "usr": "c:@M@BioTrust@E@BTIntercomMode"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlayConfig(im)mode",
+                "mangledName": "$s8BioTrust23BTIntercomOverlayConfigC4modeAA0C4ModeOvg",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BTIntercomMode",
+                    "printedName": "BioTrust.BTIntercomMode",
+                    "usr": "c:@M@BioTrust@E@BTIntercomMode"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlayConfig(im)setMode:",
+                "mangledName": "$s8BioTrust23BTIntercomOverlayConfigC4modeAA0C4ModeOvs",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8BioTrust23BTIntercomOverlayConfigC4modeAA0C4ModeOvM",
+                "mangledName": "$s8BioTrust23BTIntercomOverlayConfigC4modeAA0C4ModeOvM",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "openOnUnknown",
+            "printedName": "openOnUnknown",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlayConfig(py)openOnUnknown",
+            "mangledName": "$s8BioTrust23BTIntercomOverlayConfigC13openOnUnknownSbvp",
+            "moduleName": "BioTrust",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlayConfig(im)openOnUnknown",
+                "mangledName": "$s8BioTrust23BTIntercomOverlayConfigC13openOnUnknownSbvg",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlayConfig(im)setOpenOnUnknown:",
+                "mangledName": "$s8BioTrust23BTIntercomOverlayConfigC13openOnUnknownSbvs",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8BioTrust23BTIntercomOverlayConfigC13openOnUnknownSbvM",
+                "mangledName": "$s8BioTrust23BTIntercomOverlayConfigC13openOnUnknownSbvM",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "idleCloseSeconds",
+            "printedName": "idleCloseSeconds",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlayConfig(py)idleCloseSeconds",
+            "mangledName": "$s8BioTrust23BTIntercomOverlayConfigC16idleCloseSecondsSivp",
+            "moduleName": "BioTrust",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlayConfig(im)idleCloseSeconds",
+                "mangledName": "$s8BioTrust23BTIntercomOverlayConfigC16idleCloseSecondsSivg",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlayConfig(im)setIdleCloseSeconds:",
+                "mangledName": "$s8BioTrust23BTIntercomOverlayConfigC16idleCloseSecondsSivs",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8BioTrust23BTIntercomOverlayConfigC16idleCloseSecondsSivM",
+                "mangledName": "$s8BioTrust23BTIntercomOverlayConfigC16idleCloseSecondsSivM",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "hangUpAfterReleaseSeconds",
+            "printedName": "hangUpAfterReleaseSeconds",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlayConfig(py)hangUpAfterReleaseSeconds",
+            "mangledName": "$s8BioTrust23BTIntercomOverlayConfigC25hangUpAfterReleaseSecondsSivp",
+            "moduleName": "BioTrust",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlayConfig(im)hangUpAfterReleaseSeconds",
+                "mangledName": "$s8BioTrust23BTIntercomOverlayConfigC25hangUpAfterReleaseSecondsSivg",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlayConfig(im)setHangUpAfterReleaseSeconds:",
+                "mangledName": "$s8BioTrust23BTIntercomOverlayConfigC25hangUpAfterReleaseSecondsSivs",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8BioTrust23BTIntercomOverlayConfigC25hangUpAfterReleaseSecondsSivM",
+                "mangledName": "$s8BioTrust23BTIntercomOverlayConfigC25hangUpAfterReleaseSecondsSivM",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "callButtonVisible",
+            "printedName": "callButtonVisible",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlayConfig(py)callButtonVisible",
+            "mangledName": "$s8BioTrust23BTIntercomOverlayConfigC17callButtonVisibleSbvp",
+            "moduleName": "BioTrust",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlayConfig(im)callButtonVisible",
+                "mangledName": "$s8BioTrust23BTIntercomOverlayConfigC17callButtonVisibleSbvg",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlayConfig(im)setCallButtonVisible:",
+                "mangledName": "$s8BioTrust23BTIntercomOverlayConfigC17callButtonVisibleSbvs",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8BioTrust23BTIntercomOverlayConfigC17callButtonVisibleSbvM",
+                "mangledName": "$s8BioTrust23BTIntercomOverlayConfigC17callButtonVisibleSbvM",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "bottomInset",
+            "printedName": "bottomInset",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CGFloat",
+                "printedName": "CoreGraphics.CGFloat",
+                "usr": "s:14CoreFoundation7CGFloatV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlayConfig(py)bottomInset",
+            "mangledName": "$s8BioTrust23BTIntercomOverlayConfigC11bottomInset12CoreGraphics7CGFloatVvp",
+            "moduleName": "BioTrust",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGFloat",
+                    "printedName": "CoreGraphics.CGFloat",
+                    "usr": "s:14CoreFoundation7CGFloatV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlayConfig(im)bottomInset",
+                "mangledName": "$s8BioTrust23BTIntercomOverlayConfigC11bottomInset12CoreGraphics7CGFloatVvg",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGFloat",
+                    "printedName": "CoreGraphics.CGFloat",
+                    "usr": "s:14CoreFoundation7CGFloatV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlayConfig(im)setBottomInset:",
+                "mangledName": "$s8BioTrust23BTIntercomOverlayConfigC11bottomInset12CoreGraphics7CGFloatVvs",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8BioTrust23BTIntercomOverlayConfigC11bottomInset14CoreFoundation7CGFloatVvM",
+                "mangledName": "$s8BioTrust23BTIntercomOverlayConfigC11bottomInset12CoreGraphics7CGFloatVvM",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "apiUrl",
+            "printedName": "apiUrl",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlayConfig(py)apiUrl",
+            "mangledName": "$s8BioTrust23BTIntercomOverlayConfigC6apiUrlSSSgvp",
+            "moduleName": "BioTrust",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlayConfig(im)apiUrl",
+                "mangledName": "$s8BioTrust23BTIntercomOverlayConfigC6apiUrlSSSgvg",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlayConfig(im)setApiUrl:",
+                "mangledName": "$s8BioTrust23BTIntercomOverlayConfigC6apiUrlSSSgvs",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8BioTrust23BTIntercomOverlayConfigC6apiUrlSSSgvM",
+                "mangledName": "$s8BioTrust23BTIntercomOverlayConfigC6apiUrlSSSgvM",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BTIntercomOverlayConfig",
+                "printedName": "BioTrust.BTIntercomOverlayConfig",
+                "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlayConfig"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlayConfig(im)init",
+            "mangledName": "$s8BioTrust23BTIntercomOverlayConfigCACycfc",
+            "moduleName": "BioTrust",
+            "overriding": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override",
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlayConfig",
+        "mangledName": "$s8BioTrust23BTIntercomOverlayConfigC",
+        "moduleName": "BioTrust",
+        "objc_name": "BTIntercomOverlayConfig",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC",
+          "RawDocComment"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BTIntercomOverlayListener",
+        "printedName": "BTIntercomOverlayListener",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "intercomDidReleaseEntry",
+            "printedName": "intercomDidReleaseEntry()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@BioTrust@objc(pl)BTIntercomOverlayListener(im)intercomDidReleaseEntry",
+            "mangledName": "$s8BioTrust25BTIntercomOverlayListenerP23intercomDidReleaseEntryyyF",
+            "moduleName": "BioTrust",
+            "genericSig": "<τ_0_0 where τ_0_0 : BioTrust.BTIntercomOverlayListener>",
+            "sugared_genericSig": "<Self where Self : BioTrust.BTIntercomOverlayListener>",
+            "protocolReq": true,
+            "declAttributes": [
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "intercomDidChangeCallState",
+            "printedName": "intercomDidChangeCallState(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@BioTrust@objc(pl)BTIntercomOverlayListener(im)intercomDidChangeCallState:",
+            "mangledName": "$s8BioTrust25BTIntercomOverlayListenerP26intercomDidChangeCallStateyySSF",
+            "moduleName": "BioTrust",
+            "genericSig": "<τ_0_0 where τ_0_0 : BioTrust.BTIntercomOverlayListener>",
+            "sugared_genericSig": "<Self where Self : BioTrust.BTIntercomOverlayListener>",
+            "protocolReq": true,
+            "declAttributes": [
+              "Optional",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "intercomDidEndCall",
+            "printedName": "intercomDidEndCall(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@BioTrust@objc(pl)BTIntercomOverlayListener(im)intercomDidEndCall:",
+            "mangledName": "$s8BioTrust25BTIntercomOverlayListenerP18intercomDidEndCallyySSF",
+            "moduleName": "BioTrust",
+            "genericSig": "<τ_0_0 where τ_0_0 : BioTrust.BTIntercomOverlayListener>",
+            "sugared_genericSig": "<Self where Self : BioTrust.BTIntercomOverlayListener>",
+            "protocolReq": true,
+            "declAttributes": [
+              "Optional",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "intercomDidChangeDialerVisibility",
+            "printedName": "intercomDidChangeDialerVisibility(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@BioTrust@objc(pl)BTIntercomOverlayListener(im)intercomDidChangeDialerVisibility:",
+            "mangledName": "$s8BioTrust25BTIntercomOverlayListenerP33intercomDidChangeDialerVisibilityyySbF",
+            "moduleName": "BioTrust",
+            "genericSig": "<τ_0_0 where τ_0_0 : BioTrust.BTIntercomOverlayListener>",
+            "sugared_genericSig": "<Self where Self : BioTrust.BTIntercomOverlayListener>",
+            "protocolReq": true,
+            "declAttributes": [
+              "Optional",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "intercomDidChangeAvailability",
+            "printedName": "intercomDidChangeAvailability(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@BioTrust@objc(pl)BTIntercomOverlayListener(im)intercomDidChangeAvailability:",
+            "mangledName": "$s8BioTrust25BTIntercomOverlayListenerP29intercomDidChangeAvailabilityyySbF",
+            "moduleName": "BioTrust",
+            "genericSig": "<τ_0_0 where τ_0_0 : BioTrust.BTIntercomOverlayListener>",
+            "sugared_genericSig": "<Self where Self : BioTrust.BTIntercomOverlayListener>",
+            "protocolReq": true,
+            "declAttributes": [
+              "Optional",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "c:@M@BioTrust@objc(pl)BTIntercomOverlayListener",
+        "mangledName": "$s8BioTrust25BTIntercomOverlayListenerP",
+        "moduleName": "BioTrust",
+        "genericSig": "<τ_0_0 : AnyObject>",
+        "sugared_genericSig": "<Self : AnyObject>",
+        "objc_name": "BTIntercomOverlayListener",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BTIntercomOverlayProvider",
+        "printedName": "BTIntercomOverlayProvider",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "makeOverlay",
+            "printedName": "makeOverlay(in:session:config:listener:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UIView",
+                "printedName": "UIKit.UIView",
+                "usr": "c:objc(cs)UIView"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIView",
+                "printedName": "UIKit.UIView",
+                "usr": "c:objc(cs)UIView"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BTAccessSession",
+                "printedName": "BioTrust.BTAccessSession",
+                "usr": "c:@M@BioTrust@objc(cs)BTAccessSession"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BTIntercomOverlayConfig",
+                "printedName": "BioTrust.BTIntercomOverlayConfig",
+                "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlayConfig"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(any BioTrust.BTIntercomOverlayListener)?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BTIntercomOverlayListener",
+                    "printedName": "any BioTrust.BTIntercomOverlayListener",
+                    "usr": "c:@M@BioTrust@objc(pl)BTIntercomOverlayListener"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@BioTrust@objc(pl)BTIntercomOverlayProvider(im)makeOverlayIn:session:config:listener:",
+            "mangledName": "$s8BioTrust25BTIntercomOverlayProviderP04makeD02in7session6config8listenerSo6UIViewCAJ_AA15BTAccessSessionCAA0cD6ConfigCAA0cD8Listener_pSgtF",
+            "moduleName": "BioTrust",
+            "genericSig": "<τ_0_0 where τ_0_0 : BioTrust.BTIntercomOverlayProvider>",
+            "sugared_genericSig": "<Self where Self : BioTrust.BTIntercomOverlayProvider>",
+            "protocolReq": true,
+            "objc_name": "makeOverlayIn:session:config:listener:",
+            "declAttributes": [
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "destroyOverlay",
+            "printedName": "destroyOverlay(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIView",
+                "printedName": "UIKit.UIView",
+                "usr": "c:objc(cs)UIView"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@BioTrust@objc(pl)BTIntercomOverlayProvider(im)destroyOverlay:",
+            "mangledName": "$s8BioTrust25BTIntercomOverlayProviderP07destroyD0yySo6UIViewCF",
+            "moduleName": "BioTrust",
+            "genericSig": "<τ_0_0 where τ_0_0 : BioTrust.BTIntercomOverlayProvider>",
+            "sugared_genericSig": "<Self where Self : BioTrust.BTIntercomOverlayProvider>",
+            "protocolReq": true,
+            "declAttributes": [
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "openDialer",
+            "printedName": "openDialer(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIView",
+                "printedName": "UIKit.UIView",
+                "usr": "c:objc(cs)UIView"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@BioTrust@objc(pl)BTIntercomOverlayProvider(im)openDialer:",
+            "mangledName": "$s8BioTrust25BTIntercomOverlayProviderP10openDialeryySo6UIViewCF",
+            "moduleName": "BioTrust",
+            "genericSig": "<τ_0_0 where τ_0_0 : BioTrust.BTIntercomOverlayProvider>",
+            "sugared_genericSig": "<Self where Self : BioTrust.BTIntercomOverlayProvider>",
+            "protocolReq": true,
+            "declAttributes": [
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "closeDialer",
+            "printedName": "closeDialer(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIView",
+                "printedName": "UIKit.UIView",
+                "usr": "c:objc(cs)UIView"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@BioTrust@objc(pl)BTIntercomOverlayProvider(im)closeDialer:",
+            "mangledName": "$s8BioTrust25BTIntercomOverlayProviderP11closeDialeryySo6UIViewCF",
+            "moduleName": "BioTrust",
+            "genericSig": "<τ_0_0 where τ_0_0 : BioTrust.BTIntercomOverlayProvider>",
+            "sugared_genericSig": "<Self where Self : BioTrust.BTIntercomOverlayProvider>",
+            "protocolReq": true,
+            "declAttributes": [
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "c:@M@BioTrust@objc(pl)BTIntercomOverlayProvider",
+        "mangledName": "$s8BioTrust25BTIntercomOverlayProviderP",
+        "moduleName": "BioTrust",
+        "genericSig": "<τ_0_0 : AnyObject>",
+        "sugared_genericSig": "<Self : AnyObject>",
+        "objc_name": "BTIntercomOverlayProvider",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BTIntercomOverlay",
+        "printedName": "BTIntercomOverlay",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "isAvailable",
+            "printedName": "isAvailable",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlay(cpy)isAvailable",
+            "mangledName": "$s8BioTrust17BTIntercomOverlayC11isAvailableSbvpZ",
+            "moduleName": "BioTrust",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlay(cm)isAvailable",
+                "mangledName": "$s8BioTrust17BTIntercomOverlayC11isAvailableSbvgZ",
+                "moduleName": "BioTrust",
+                "static": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "attach",
+            "printedName": "attach(to:session:config:listener:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIView?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIView",
+                    "printedName": "UIKit.UIView",
+                    "usr": "c:objc(cs)UIView"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIView",
+                "printedName": "UIKit.UIView",
+                "usr": "c:objc(cs)UIView"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BTAccessSession",
+                "printedName": "BioTrust.BTAccessSession",
+                "usr": "c:@M@BioTrust@objc(cs)BTAccessSession"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BTIntercomOverlayConfig",
+                "printedName": "BioTrust.BTIntercomOverlayConfig",
+                "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlayConfig"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(any BioTrust.BTIntercomOverlayListener)?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BTIntercomOverlayListener",
+                    "printedName": "any BioTrust.BTIntercomOverlayListener",
+                    "usr": "c:@M@BioTrust@objc(pl)BTIntercomOverlayListener"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlay(cm)attachTo:session:config:listener:",
+            "mangledName": "$s8BioTrust17BTIntercomOverlayC6attach2to7session6config8listenerSo6UIViewCSgAJ_AA15BTAccessSessionCAA0cD6ConfigCAA0cD8Listener_pSgtFZ",
+            "moduleName": "BioTrust",
+            "static": true,
+            "objc_name": "attachTo:session:config:listener:",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "DiscardableResult",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "detach",
+            "printedName": "detach(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIView?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIView",
+                    "printedName": "UIKit.UIView",
+                    "usr": "c:objc(cs)UIView"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlay(cm)detach:",
+            "mangledName": "$s8BioTrust17BTIntercomOverlayC6detachyySo6UIViewCSgFZ",
+            "moduleName": "BioTrust",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "openDialer",
+            "printedName": "openDialer(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIView?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIView",
+                    "printedName": "UIKit.UIView",
+                    "usr": "c:objc(cs)UIView"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlay(cm)openDialer:",
+            "mangledName": "$s8BioTrust17BTIntercomOverlayC10openDialeryySo6UIViewCSgFZ",
+            "moduleName": "BioTrust",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "closeDialer",
+            "printedName": "closeDialer(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIView?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIView",
+                    "printedName": "UIKit.UIView",
+                    "usr": "c:objc(cs)UIView"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlay(cm)closeDialer:",
+            "mangledName": "$s8BioTrust17BTIntercomOverlayC11closeDialeryySo6UIViewCSgFZ",
+            "moduleName": "BioTrust",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BTIntercomOverlay",
+                "printedName": "BioTrust.BTIntercomOverlay",
+                "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlay"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlay(im)init",
+            "mangledName": "$s8BioTrust17BTIntercomOverlayCACycfc",
+            "moduleName": "BioTrust",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@BioTrust@objc(cs)BTIntercomOverlay",
+        "mangledName": "$s8BioTrust17BTIntercomOverlayC",
+        "moduleName": "BioTrust",
+        "objc_name": "BTIntercomOverlay",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "ObjC",
+          "RawDocComment"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           }
         ]
       },
@@ -16949,6 +19928,135 @@
                 "declKind": "Accessor",
                 "usr": "s:8BioTrust25BiometricValidatorServiceC7sessionAA0aB7SessionVSgvM",
                 "mangledName": "$s8BioTrust25BiometricValidatorServiceC7sessionAA0aB7SessionVSgvM",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "cabecalhosExtras",
+            "printedName": "cabecalhosExtras",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8BioTrust25BiometricValidatorServiceC16cabecalhosExtrasSDyS2SGvp",
+            "mangledName": "$s8BioTrust25BiometricValidatorServiceC16cabecalhosExtrasSDyS2SGvp",
+            "moduleName": "BioTrust",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[Swift.String : Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8BioTrust25BiometricValidatorServiceC16cabecalhosExtrasSDyS2SGvg",
+                "mangledName": "$s8BioTrust25BiometricValidatorServiceC16cabecalhosExtrasSDyS2SGvg",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[Swift.String : Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8BioTrust25BiometricValidatorServiceC16cabecalhosExtrasSDyS2SGvs",
+                "mangledName": "$s8BioTrust25BiometricValidatorServiceC16cabecalhosExtrasSDyS2SGvs",
+                "moduleName": "BioTrust",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8BioTrust25BiometricValidatorServiceC16cabecalhosExtrasSDyS2SGvM",
+                "mangledName": "$s8BioTrust25BiometricValidatorServiceC16cabecalhosExtrasSDyS2SGvM",
                 "moduleName": "BioTrust",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -23906,224 +27014,364 @@
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/FaceMatchManagerLauncher.swift",
       "kind": "BooleanLiteral",
-      "offset": 1590,
+      "offset": 1599,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/FaceMatchManagerLauncher.swift",
       "kind": "Array",
-      "offset": 1718,
+      "offset": 1727,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/FaceMatchManagerLauncher.swift",
       "kind": "BooleanLiteral",
-      "offset": 1875,
+      "offset": 1884,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/FaceMatchManagerLauncher.swift",
       "kind": "IntegerLiteral",
-      "offset": 10466,
+      "offset": 10471,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
       "kind": "IntegerLiteral",
-      "offset": 256,
+      "offset": 273,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
       "kind": "IntegerLiteral",
-      "offset": 344,
+      "offset": 361,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
       "kind": "IntegerLiteral",
-      "offset": 449,
+      "offset": 466,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
       "kind": "IntegerLiteral",
-      "offset": 543,
+      "offset": 560,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
       "kind": "IntegerLiteral",
-      "offset": 638,
+      "offset": 655,
       "length": 1,
       "value": "4"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
       "kind": "StringLiteral",
-      "offset": 1600,
+      "offset": 2422,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
       "kind": "Array",
-      "offset": 1788,
+      "offset": 2610,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
       "kind": "StringLiteral",
-      "offset": 2259,
+      "offset": 3081,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
       "kind": "BooleanLiteral",
-      "offset": 2306,
+      "offset": 3128,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
       "kind": "BooleanLiteral",
-      "offset": 2537,
+      "offset": 3359,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
       "kind": "IntegerLiteral",
-      "offset": 2753,
+      "offset": 3575,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
       "kind": "IntegerLiteral",
-      "offset": 2963,
+      "offset": 3785,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
       "kind": "IntegerLiteral",
-      "offset": 3087,
+      "offset": 3909,
       "length": 2,
       "value": "30"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
       "kind": "BooleanLiteral",
-      "offset": 3210,
+      "offset": 4032,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
       "kind": "BooleanLiteral",
-      "offset": 3558,
+      "offset": 4380,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
       "kind": "BooleanLiteral",
-      "offset": 8006,
+      "offset": 9606,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
       "kind": "BooleanLiteral",
-      "offset": 8339,
+      "offset": 9939,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
       "kind": "BooleanLiteral",
-      "offset": 9095,
+      "offset": 10695,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
       "kind": "BooleanLiteral",
-      "offset": 9405,
+      "offset": 11005,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
       "kind": "IntegerLiteral",
-      "offset": 10000,
+      "offset": 11600,
       "length": 2,
       "value": "40"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
+      "kind": "StringLiteral",
+      "offset": 11764,
+      "length": 21,
+      "value": "\"X-Interfone-Chamada\""
+    },
+    {
+      "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
       "kind": "BooleanLiteral",
-      "offset": 20081,
+      "offset": 12186,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
       "kind": "BooleanLiteral",
-      "offset": 24057,
+      "offset": 12317,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
+      "kind": "BooleanLiteral",
+      "offset": 12683,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
+      "kind": "BooleanLiteral",
+      "offset": 13447,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
+      "kind": "BooleanLiteral",
+      "offset": 13499,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
+      "kind": "BooleanLiteral",
+      "offset": 13531,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
+      "kind": "BooleanLiteral",
+      "offset": 13943,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
+      "kind": "BooleanLiteral",
+      "offset": 14404,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
+      "kind": "BooleanLiteral",
+      "offset": 14423,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
+      "kind": "BooleanLiteral",
+      "offset": 14476,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
+      "kind": "BooleanLiteral",
+      "offset": 31250,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
+      "kind": "BooleanLiteral",
+      "offset": 35482,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
       "kind": "IntegerLiteral",
-      "offset": 26446,
+      "offset": 38118,
       "length": 2,
       "value": "12"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
       "kind": "IntegerLiteral",
-      "offset": 36217,
+      "offset": 49272,
       "length": 2,
       "value": "12"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
       "kind": "IntegerLiteral",
-      "offset": 36316,
+      "offset": 49371,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/AccessControlSession.swift",
       "kind": "IntegerLiteral",
-      "offset": 36452,
+      "offset": 49507,
       "length": 2,
       "value": "16"
     },
     {
+      "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/IntercomOverlay.swift",
+      "kind": "IntegerLiteral",
+      "offset": 327,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/IntercomOverlay.swift",
+      "kind": "IntegerLiteral",
+      "offset": 375,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/IntercomOverlay.swift",
+      "kind": "IntegerLiteral",
+      "offset": 423,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/IntercomOverlay.swift",
+      "kind": "BooleanLiteral",
+      "offset": 710,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/IntercomOverlay.swift",
+      "kind": "IntegerLiteral",
+      "offset": 837,
+      "length": 2,
+      "value": "12"
+    },
+    {
+      "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/IntercomOverlay.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1023,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/IntercomOverlay.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1120,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/IntercomOverlay.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1260,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/IntercomOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 3594,
+      "length": 31,
+      "value": "\"BTIntercomOverlayProviderImpl\""
+    },
+    {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/TerminalCredential.swift",
       "kind": "StringLiteral",
-      "offset": 1492,
+      "offset": 1656,
       "length": 24,
       "value": "\"biotrust.terminalToken\""
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/TerminalCredential.swift",
       "kind": "StringLiteral",
-      "offset": 1558,
+      "offset": 1722,
       "length": 25,
       "value": "\"biotrust.terminalPolicy\""
     },
@@ -24137,21 +27385,21 @@
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/Services\/AuthService.swift",
       "kind": "StringLiteral",
-      "offset": 1214,
+      "offset": 1103,
       "length": 32,
       "value": "\"biotrust.antiSpoofingThreshold\""
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/Services\/AuthService.swift",
       "kind": "FloatLiteral",
-      "offset": 1343,
+      "offset": 1232,
       "length": 4,
       "value": "0.70"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/Services\/AuthService.swift",
       "kind": "BooleanLiteral",
-      "offset": 2837,
+      "offset": 2726,
       "length": 5,
       "value": "false"
     },
@@ -24585,42 +27833,49 @@
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/Services\/BiometricValidatorService.swift",
       "kind": "FloatLiteral",
-      "offset": 474,
+      "offset": 442,
       "length": 4,
       "value": "40.0"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/Services\/BiometricValidatorService.swift",
+      "kind": "Dictionary",
+      "offset": 561,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/Services\/BiometricValidatorService.swift",
       "kind": "IntegerLiteral",
-      "offset": 778,
+      "offset": 864,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/Services\/BiometricValidatorService.swift",
       "kind": "Array",
-      "offset": 1194,
+      "offset": 1280,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/Services\/BiometricValidatorService.swift",
       "kind": "IntegerLiteral",
-      "offset": 14385,
+      "offset": 14604,
       "length": 3,
       "value": "720"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/Services\/BiometricValidatorService.swift",
       "kind": "IntegerLiteral",
-      "offset": 14425,
+      "offset": 14644,
       "length": 3,
       "value": "960"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/Services\/BiometricValidatorService.swift",
       "kind": "BooleanLiteral",
-      "offset": 14932,
+      "offset": 15151,
       "length": 5,
       "value": "false"
     },
@@ -25264,63 +28519,63 @@
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/BioTrustManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 322,
+      "offset": 318,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/BioTrustManager.swift",
       "kind": "StringLiteral",
-      "offset": 2014,
+      "offset": 2010,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/BioTrustManager.swift",
       "kind": "StringLiteral",
-      "offset": 2040,
+      "offset": 2036,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/BioTrustManager.swift",
       "kind": "StringLiteral",
-      "offset": 2099,
+      "offset": 2095,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/BioTrustManager.swift",
       "kind": "StringLiteral",
-      "offset": 2130,
+      "offset": 2126,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/BioTrustManager.swift",
       "kind": "StringLiteral",
-      "offset": 4657,
+      "offset": 4653,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/BioTrustManager.swift",
       "kind": "StringLiteral",
-      "offset": 4683,
+      "offset": 4679,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/BioTrustManager.swift",
       "kind": "StringLiteral",
-      "offset": 4742,
+      "offset": 4738,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/BioTrust\/BioTrustManager.swift",
       "kind": "StringLiteral",
-      "offset": 4773,
+      "offset": 4769,
       "length": 2,
       "value": "\"\""
     },
@@ -25355,525 +28610,539 @@
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "Array",
-      "offset": 4286,
+      "offset": 3891,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 4330,
+      "offset": 3935,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "FloatLiteral",
-      "offset": 4418,
+      "offset": 4023,
       "length": 4,
       "value": "10.0"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "BooleanLiteral",
-      "offset": 4530,
+      "offset": 4135,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "BooleanLiteral",
-      "offset": 4584,
+      "offset": 4189,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "BooleanLiteral",
-      "offset": 4937,
+      "offset": 4542,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "Array",
-      "offset": 8321,
+      "offset": 7926,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "Array",
-      "offset": 8375,
+      "offset": 7980,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 8413,
+      "offset": 8018,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "BooleanLiteral",
-      "offset": 8492,
+      "offset": 8097,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "BooleanLiteral",
-      "offset": 8532,
+      "offset": 8137,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "StringLiteral",
-      "offset": 9389,
+      "offset": 8994,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "Array",
-      "offset": 9840,
+      "offset": 9445,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 9883,
+      "offset": 9488,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 9995,
+      "offset": 9600,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "BooleanLiteral",
-      "offset": 11006,
+      "offset": 10611,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "BooleanLiteral",
-      "offset": 11887,
+      "offset": 11492,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 11933,
+      "offset": 11538,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 11981,
+      "offset": 11586,
       "length": 3,
       "value": "120"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "BooleanLiteral",
-      "offset": 12129,
+      "offset": 11734,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 12291,
+      "offset": 11896,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "FloatLiteral",
-      "offset": 12347,
+      "offset": 11952,
       "length": 4,
       "value": "30.0"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "BooleanLiteral",
-      "offset": 12854,
+      "offset": 12459,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "FloatLiteral",
-      "offset": 12956,
+      "offset": 12561,
       "length": 3,
       "value": "2.0"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "BooleanLiteral",
-      "offset": 13136,
+      "offset": 12741,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "StringLiteral",
-      "offset": 13336,
+      "offset": 12941,
       "length": 14,
       "value": "\"camera.queue\""
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 13474,
+      "offset": 13079,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 13519,
+      "offset": 13124,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 13570,
+      "offset": 13175,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 13617,
+      "offset": 13222,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 13696,
+      "offset": 13301,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 13734,
+      "offset": 13339,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "Array",
-      "offset": 13778,
+      "offset": 13383,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "Dictionary",
-      "offset": 13885,
+      "offset": 13490,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 13918,
+      "offset": 13523,
       "length": 2,
       "value": "20"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 13961,
+      "offset": 13566,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 14005,
+      "offset": 13610,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 14049,
+      "offset": 13654,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 14089,
+      "offset": 13694,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "BooleanLiteral",
-      "offset": 14134,
+      "offset": 13739,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 14176,
+      "offset": 13781,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 14217,
+      "offset": 13822,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "FloatLiteral",
-      "offset": 14315,
+      "offset": 13920,
       "length": 3,
       "value": "3.0"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "BooleanLiteral",
-      "offset": 14390,
+      "offset": 13995,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 14443,
+      "offset": 14048,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "Array",
-      "offset": 14489,
+      "offset": 14094,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 14533,
+      "offset": 14138,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 14585,
+      "offset": 14190,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 14634,
+      "offset": 14239,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 14681,
+      "offset": 14286,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 14877,
+      "offset": 14482,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 14926,
+      "offset": 14531,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "Array",
-      "offset": 14974,
+      "offset": 14579,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 15020,
+      "offset": 14625,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "Array",
-      "offset": 15146,
+      "offset": 14751,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 15188,
+      "offset": 14793,
       "length": 2,
       "value": "15"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 15293,
+      "offset": 14898,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "BooleanLiteral",
-      "offset": 15471,
+      "offset": 15076,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "FloatLiteral",
-      "offset": 16614,
+      "offset": 16187,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 16698,
+      "offset": 16271,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 16747,
+      "offset": 16320,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 16871,
+      "offset": 16444,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 16926,
+      "offset": 16499,
       "length": 2,
       "value": "15"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "FloatLiteral",
-      "offset": 17042,
+      "offset": 16615,
       "length": 3,
       "value": "0.3"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "BooleanLiteral",
-      "offset": 17109,
+      "offset": 16682,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "FloatLiteral",
-      "offset": 29432,
+      "offset": 29005,
       "length": 3,
       "value": "0.3"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "BooleanLiteral",
-      "offset": 30327,
+      "offset": 29900,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "BooleanLiteral",
-      "offset": 30628,
+      "offset": 30201,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "BooleanLiteral",
-      "offset": 31887,
+      "offset": 31460,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "BooleanLiteral",
-      "offset": 32263,
+      "offset": 31698,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
+      "kind": "Dictionary",
+      "offset": 31823,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
+      "kind": "BooleanLiteral",
+      "offset": 33993,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "BooleanLiteral",
-      "offset": 34186,
+      "offset": 35916,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "BooleanLiteral",
-      "offset": 82644,
+      "offset": 84654,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "Array",
-      "offset": 115979,
+      "offset": 117989,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 116019,
+      "offset": 118029,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/FaceBiometricValidator.swift",
       "kind": "BooleanLiteral",
-      "offset": 144015,
+      "offset": 146100,
       "length": 5,
       "value": "false"
     },
@@ -25964,7 +29233,7 @@
     {
       "filePath": "\/Volumes\/Production\/Development\/BioTrust\/SDKs\/BiometricFaceValidation-SDK\/BiometricFaceValidator\/EnderecoDaApi.swift",
       "kind": "FloatLiteral",
-      "offset": 1251,
+      "offset": 662,
       "length": 3,
       "value": "1.5"
     },

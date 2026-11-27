@@ -388,10 +388,26 @@ SWIFT_CLASS_NAMED("BTAccessSession")
 @property (nonatomic, weak) id <BTAccessDelegate> _Nullable delegate;
 /// Access point name reported by the server, when available.
 @property (nonatomic, readonly, copy) NSString * _Nullable accessPointName;
+/// The server reported that the access point of this terminal has the intercom enabled.
+/// False when the terminal is not assigned to an access point or the policy has not
+/// arrived yet.
+@property (nonatomic, readonly) BOOL isIntercomEnabledAtAccessPoint;
+/// The account has the intercom enabled by the platform administration.
+/// Also false while the access point policy has not arrived and when the terminal is not
+/// assigned to an access point. Without it, calling units is not offered in any
+/// configuration.
+@property (nonatomic, readonly) BOOL isIntercomAllowed;
+/// Unit directories the terminal can call, from the access point policy.
+/// Empty without the intercom or while the policy has not arrived.
+/// The access point has a concierge the terminal can call. Without unit directories, the
+/// concierge is the only call offered.
+@property (nonatomic, readonly) BOOL isIntercomConciergeAvailable;
+/// API address in use by the session.
+@property (nonatomic, readonly, copy) NSString * _Nonnull apiUrlInUse;
 - (nonnull instancetype)initWithConfig:(BTAccessConfig * _Nonnull)config OBJC_DESIGNATED_INITIALIZER;
 /// Starts the session on the given view.
 - (void)startIn:(UIView * _Nonnull)previewView;
-/// Fecha a câmera e volta ao repouso.
+/// Closes the camera and stops the session.
 - (void)stop;
 /// Signals that the person has passed, so the session resumes searching.
 /// Without this call, the session resumes when the grant window expires.
@@ -472,6 +488,94 @@ SWIFT_CLASS_NAMED("BTFaceMatchManagerResult")
 @property (nonatomic, readonly) BOOL cancelled;
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;
 + (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
+@end
+
+/// Availability of the intercom interface.
+typedef SWIFT_ENUM(NSInteger, BTIntercomMode, open) {
+/// Follows the server: available when the access point of this terminal has the intercom.
+  BTIntercomModeAuto = 0,
+/// Always available.
+  BTIntercomModeEnabled = 1,
+/// Never available.
+  BTIntercomModeDisabled = 2,
+};
+
+@class BTIntercomOverlayConfig;
+@protocol BTIntercomOverlayListener;
+
+/// Intercom interface placed over the access control camera: call button, dial pad and call
+/// progress.
+/// The interface lives in the optional intercom module. When the application does not include
+/// the module, <code>isAvailable</code> is false and <code>attach</code> returns nil.
+SWIFT_CLASS_NAMED("BTIntercomOverlay")
+@interface BTIntercomOverlay : NSObject
+/// The application includes the intercom module.
+SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly) BOOL isAvailable;)
++ (BOOL)isAvailable SWIFT_WARN_UNUSED_RESULT;
+/// Adds the intercom interface to <code>container</code>, which must cover the same area as the
+/// camera preview of <code>session</code>.
+/// Returns the interface view, or nil when the module is not available.
++ (UIView * _Nullable)attachTo:(UIView * _Nonnull)container session:(BTAccessSession * _Nonnull)session config:(BTIntercomOverlayConfig * _Nonnull)config listener:(id <BTIntercomOverlayListener> _Nullable)listener;
+/// Ends the call in progress, if any, and removes the interface.
++ (void)detach:(UIView * _Nullable)overlay;
+/// Opens the dial pad. No effect during a call or when the intercom is unavailable.
++ (void)openDialer:(UIView * _Nullable)overlay;
+/// Closes the dial pad. Does not end a call in progress.
++ (void)closeDialer:(UIView * _Nullable)overlay;
+- (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
+@end
+
+
+/// Settings of the intercom interface.
+SWIFT_CLASS_NAMED("BTIntercomOverlayConfig")
+@interface BTIntercomOverlayConfig : NSObject
+@property (nonatomic) enum BTIntercomMode mode;
+/// Opens the dial pad when a face is read and not recognized.
+@property (nonatomic) BOOL openOnUnknown;
+/// Seconds without use before the dial pad closes. Zero keeps it open.
+@property (nonatomic) NSInteger idleCloseSeconds;
+/// Seconds between the entry release and the automatic end of the call. Zero keeps the
+/// call until someone ends it.
+@property (nonatomic) NSInteger hangUpAfterReleaseSeconds;
+/// Shows the call button over the camera.
+@property (nonatomic) BOOL callButtonVisible;
+/// Height, in points, reserved at the bottom of the camera for application elements.
+@property (nonatomic) CGFloat bottomInset;
+/// Intercom API address. Nil uses the address of the access control session.
+@property (nonatomic, copy) NSString * _Nullable apiUrl;
+- (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
+@end
+
+
+/// Events reported by the intercom interface. Delivered on the main thread.
+SWIFT_PROTOCOL_NAMED("BTIntercomOverlayListener")
+@protocol BTIntercomOverlayListener
+/// The resident released the entry. Driving the physical device is the responsibility of
+/// the application.
+- (void)intercomDidReleaseEntry;
+@optional
+/// Call state: <code>idle</code>, <code>calling</code>, <code>ringing</code> or <code>answered</code>.
+- (void)intercomDidChangeCallState:(NSString * _Nonnull)state;
+/// The call ended: <code>unanswered</code>, <code>declined</code>, <code>entry_denied</code>, <code>ended_by_resident</code>,
+/// <code>ended_by_terminal</code>, <code>timeout</code> or <code>connection_lost</code>.
+- (void)intercomDidEndCall:(NSString * _Nonnull)reason;
+/// The dial pad was opened or closed.
+- (void)intercomDidChangeDialerVisibility:(BOOL)open;
+/// Calling units started or stopped being offered.
+/// Follows the configured mode, the access point policy and the account enablement. Lets
+/// application screens that cover the camera, such as an idle screen, offer the call
+/// themselves. Also reported right after <code>attach</code>.
+- (void)intercomDidChangeAvailability:(BOOL)available;
+@end
+
+
+/// Entry point implemented by the intercom module.
+SWIFT_PROTOCOL_NAMED("BTIntercomOverlayProvider")
+@protocol BTIntercomOverlayProvider
+- (UIView * _Nonnull)makeOverlayIn:(UIView * _Nonnull)container session:(BTAccessSession * _Nonnull)session config:(BTIntercomOverlayConfig * _Nonnull)config listener:(id <BTIntercomOverlayListener> _Nullable)listener SWIFT_WARN_UNUSED_RESULT;
+- (void)destroyOverlay:(UIView * _Nonnull)overlay;
+- (void)openDialer:(UIView * _Nonnull)overlay;
+- (void)closeDialer:(UIView * _Nonnull)overlay;
 @end
 
 enum BTValidationMode : NSInteger;
@@ -589,7 +693,7 @@ SWIFT_CLASS("_TtC8BioTrust16BioTrustAuthData")
 /// Swift interface to the framework.
 SWIFT_CLASS("_TtC8BioTrust15BioTrustManager")
 @interface BioTrustManager : NSObject
-/// Instância singleton
+/// Shared instance.
 SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) BioTrustManager * _Nonnull shared;)
 + (BioTrustManager * _Nonnull)shared SWIFT_WARN_UNUSED_RESULT;
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;

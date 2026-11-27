@@ -7,6 +7,7 @@ import AVFoundation
 import AudioToolbox
 @_exported import BioTrust
 import CommonCrypto
+import CoreVideo
 import FingerprintPro
 import Foundation
 import Security
@@ -191,6 +192,18 @@ public struct BTAccessPolicy : Swift.Codable {
   public let idleSeconds: Swift.Int
   public let watchForFace: Swift.Bool
   public let restrictedAccess: Swift.Bool
+  public let intercom: Swift.Bool?
+  public let intercomAllowed: Swift.Bool?
+  public let intercomDirectories: [BioTrust.BTIntercomDirectory]?
+  public let intercomConcierge: Swift.Bool?
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct BTIntercomDirectory : Swift.Codable, Swift.Equatable, Swift.Sendable {
+  public let id: Swift.Int
+  public let name: Swift.String
+  public init(id: Swift.Int, name: Swift.String)
+  public static func == (a: BioTrust.BTIntercomDirectory, b: BioTrust.BTIntercomDirectory) -> Swift.Bool
   public func encode(to encoder: any Swift.Encoder) throws
   public init(from decoder: any Swift.Decoder) throws
 }
@@ -221,6 +234,13 @@ public struct BTAccessPolicy : Swift.Codable {
   @objc optional func accessSession(_ session: BioTrust.BTAccessSession, didReportDiagnostics texto: Swift.String)
   @objc optional func accessSessionDidDenyPermission(_ session: BioTrust.BTAccessSession, reason: Swift.String)
 }
+public protocol BTIntercomSessionObserver : AnyObject {
+  func intercomSessionDidAuthorize()
+  func intercomSessionDidFindUnknown()
+  func intercomSessionDidChangePresence(_ present: Swift.Bool)
+  func intercomSessionDidFailLiveness()
+  func intercomSessionDidValidate(transactionCode: Swift.Int)
+}
 @objc(BTAccessSession) public class BTAccessSession : ObjectiveC.NSObject {
   @objc public var state: BioTrust.BTAccessState {
     @objc get
@@ -229,6 +249,26 @@ public struct BTAccessPolicy : Swift.Codable {
   @objc public var accessPointName: Swift.String? {
     @objc get
   }
+  weak public var intercomObserver: (any BioTrust.BTIntercomSessionObserver)?
+  @objc public var isIntercomEnabledAtAccessPoint: Swift.Bool {
+    @objc get
+  }
+  @objc public var isIntercomAllowed: Swift.Bool {
+    @objc get
+  }
+  @objc public var isIntercomConciergeAvailable: Swift.Bool {
+    @objc get
+  }
+  public var intercomDirectories: [BioTrust.BTIntercomDirectory] {
+    get
+  }
+  @objc public var apiUrlInUse: Swift.String {
+    @objc get
+  }
+  public func intercomTerminalToken() async -> Swift.String?
+  public func setIntercomCall(_ callId: Swift.String?)
+  public func setIntercomFrameListener(_ listener: ((CoreVideo.CVPixelBuffer, Swift.Int, Swift.Int64) -> Swift.Void)?)
+  public func setRecognitionPaused(_ paused: Swift.Bool)
   @objc public init(config: BioTrust.BTAccessConfig)
   @objc public func start(in previewView: UIKit.UIView)
   @objc public func stop()
@@ -259,6 +299,52 @@ extension BioTrust.BTAccessSession : BioTrust.ValidationCallback {
   public func onFaceNeedsToStraighten()
   public func onReturnToCenter()
   public func onProcessingValidation()
+}
+@objc public enum BTIntercomMode : Swift.Int {
+  case auto = 0
+  case enabled = 1
+  case disabled = 2
+  public init?(rawValue: Swift.Int)
+  public typealias RawValue = Swift.Int
+  public var rawValue: Swift.Int {
+    get
+  }
+}
+@_inheritsConvenienceInitializers @objc(BTIntercomOverlayConfig) public class BTIntercomOverlayConfig : ObjectiveC.NSObject {
+  @objc public var mode: BioTrust.BTIntercomMode
+  @objc public var openOnUnknown: Swift.Bool
+  @objc public var idleCloseSeconds: Swift.Int
+  @objc public var hangUpAfterReleaseSeconds: Swift.Int
+  @objc public var callButtonVisible: Swift.Bool
+  @objc public var bottomInset: CoreFoundation.CGFloat
+  @objc public var apiUrl: Swift.String?
+  @objc override dynamic public init()
+  @objc deinit
+}
+@objc(BTIntercomOverlayListener) public protocol BTIntercomOverlayListener {
+  @objc func intercomDidReleaseEntry()
+  @objc optional func intercomDidChangeCallState(_ state: Swift.String)
+  @objc optional func intercomDidEndCall(_ reason: Swift.String)
+  @objc optional func intercomDidChangeDialerVisibility(_ open: Swift.Bool)
+  @objc optional func intercomDidChangeAvailability(_ available: Swift.Bool)
+}
+@objc(BTIntercomOverlayProvider) public protocol BTIntercomOverlayProvider {
+  @objc func makeOverlay(in container: UIKit.UIView, session: BioTrust.BTAccessSession, config: BioTrust.BTIntercomOverlayConfig, listener: (any BioTrust.BTIntercomOverlayListener)?) -> UIKit.UIView
+  @objc func destroyOverlay(_ overlay: UIKit.UIView)
+  @objc func openDialer(_ overlay: UIKit.UIView)
+  @objc func closeDialer(_ overlay: UIKit.UIView)
+}
+@_inheritsConvenienceInitializers @objc(BTIntercomOverlay) final public class BTIntercomOverlay : ObjectiveC.NSObject {
+  @objc public static var isAvailable: Swift.Bool {
+    @objc get
+  }
+  @discardableResult
+  @objc public static func attach(to container: UIKit.UIView, session: BioTrust.BTAccessSession, config: BioTrust.BTIntercomOverlayConfig, listener: (any BioTrust.BTIntercomOverlayListener)?) -> UIKit.UIView?
+  @objc public static func detach(_ overlay: UIKit.UIView?)
+  @objc public static func openDialer(_ overlay: UIKit.UIView?)
+  @objc public static func closeDialer(_ overlay: UIKit.UIView?)
+  @objc override dynamic public init()
+  @objc deinit
 }
 public struct FaceBox {
   public let confidence: Swift.Float
@@ -470,6 +556,7 @@ public class RegisterResult {
   public var apiUrl: Swift.String
   public var accessToken: Swift.String
   public var session: BioTrust.BioTrustSession?
+  public var cabecalhosExtras: [Swift.String : Swift.String]
   public func BiometricValidation(face: UIKit.UIImage, livenessConfidence: Swift.Float, quadrosExtras: [UIKit.UIImage] = []) async throws -> (Swift.Bool, BioTrust.DocumentValidationResult?, BioTrust.FaceMatchResponse?)
   @objc deinit
 }
@@ -692,6 +779,9 @@ extension BioTrust.BTDocumentType : Swift.RawRepresentable {}
 extension BioTrust.BTAccessState : Swift.Equatable {}
 extension BioTrust.BTAccessState : Swift.Hashable {}
 extension BioTrust.BTAccessState : Swift.RawRepresentable {}
+extension BioTrust.BTIntercomMode : Swift.Equatable {}
+extension BioTrust.BTIntercomMode : Swift.Hashable {}
+extension BioTrust.BTIntercomMode : Swift.RawRepresentable {}
 extension BioTrust.DocumentType : Swift.Equatable {}
 extension BioTrust.DocumentType : Swift.Hashable {}
 extension BioTrust.DocumentType : Swift.RawRepresentable {}
